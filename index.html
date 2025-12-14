@@ -1,0 +1,827 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>۵ آرایشگاه مردانه برتر ایذه | نسخه ویژه</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        :root {
+            --primary: #8a2be2;
+            --primary-dark: #5a189a;
+            --secondary: #ff6b6b;
+            --accent: #00d4ff;
+            --light: #f8f9ff;
+            --dark: #1a1a2e;
+            --gradient: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            --gradient-accent: linear-gradient(135deg, var(--secondary), #ff8e53);
+            --shadow: 0 10px 30px rgba(138, 43, 226, 0.15);
+            --shadow-hover: 0 20px 40px rgba(138, 43, 226, 0.25);
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+        
+        @keyframes shimmer {
+            0% { background-position: -200% center; }
+            100% { background-position: 200% center; }
+        }
+        
+        @keyframes slideInRight {
+            from { transform: translateX(30px); opacity: 0; }
+            to { transform: translateX(0); opacity: 1; }
+        }
+        
+        @keyframes fadeInUp {
+            from { transform: translateY(20px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+        
+        @keyframes glow {
+            0%, 100% { box-shadow: 0 0 10px rgba(0, 212, 255, 0.5); }
+            50% { box-shadow: 0 0 25px rgba(0, 212, 255, 0.8); }
+        }
+        
+        @keyframes rotateBadge {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #f5f7ff 0%, #eef1ff 100%);
+            color: var(--dark);
+            line-height: 1.7;
+            overflow-x: hidden;
+            position: relative;
+        }
+        
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(circle at 10% 20%, rgba(138, 43, 226, 0.05) 0%, transparent 20%),
+                radial-gradient(circle at 90% 80%, rgba(255, 107, 107, 0.05) 0%, transparent 20%),
+                radial-gradient(circle at 50% 50%, rgba(0, 212, 255, 0.03) 0%, transparent 30%);
+            z-index: -1;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        /* هدر با انیمیشن */
+        .header {
+            background: var(--gradient);
+            color: white;
+            padding: 50px 20px;
+            text-align: center;
+            border-radius: 0 0 30px 30px;
+            margin-bottom: 40px;
+            position: relative;
+            overflow: hidden;
+            animation: slideInRight 1s ease-out;
+        }
+        
+        .header::before {
+            content: "";
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(
+                to right,
+                transparent 20%,
+                rgba(255, 255, 255, 0.1) 50%,
+                transparent 80%
+            );
+            animation: shimmer 8s infinite linear;
+        }
+        
+        .header-content {
+            position: relative;
+            z-index: 2;
+        }
+        
+        .logo-container {
+            position: relative;
+            width: 120px;
+            height: 120px;
+            margin: 0 auto 25px;
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        .logo {
+            width: 100%;
+            height: 100%;
+            background: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 50px;
+            color: var(--primary);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+        }
+        
+        .logo-badge {
+            position: absolute;
+            top: -10px;
+            right: -10px;
+            background: var(--secondary);
+            color: white;
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 18px;
+            box-shadow: 0 5px 15px rgba(255, 107, 107, 0.5);
+            animation: pulse 2s infinite, rotateBadge 20s infinite linear;
+        }
+        
+        h1 {
+            font-size: 2.8rem;
+            margin-bottom: 15px;
+            text-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+        
+        .header-subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        
+        .intro {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            margin: 40px 0;
+            box-shadow: var(--shadow);
+            position: relative;
+            overflow: hidden;
+            animation: fadeInUp 0.8s ease-out 0.3s both;
+        }
+        
+        .intro::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 8px;
+            height: 100%;
+            background: var(--gradient-accent);
+        }
+        
+        .highlight {
+            background: linear-gradient(90deg, var(--secondary), #ff8e53);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            font-weight: 800;
+            font-size: 1.3em;
+            position: relative;
+            display: inline-block;
+        }
+        
+        .highlight::after {
+            content: "";
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background: linear-gradient(90deg, var(--secondary), #ff8e53);
+            border-radius: 3px;
+            animation: pulse 2s infinite;
+        }
+        
+        /* جعبه تبلیغات ویژه */
+        .ad-master {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            color: white;
+            padding: 40px;
+            border-radius: 25px;
+            margin: 50px 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            animation: fadeInUp 0.8s ease-out 0.5s both;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+            border: 2px solid transparent;
+            background-clip: padding-box;
+        }
+        
+        .ad-master::before {
+            content: "";
+            position: absolute;
+            top: -2px;
+            left: -2px;
+            right: -2px;
+            bottom: -2px;
+            background: linear-gradient(45deg, var(--accent), var(--primary), var(--secondary));
+            border-radius: 27px;
+            z-index: -1;
+            animation: glow 4s infinite alternate;
+        }
+        
+        .ad-badge {
+            position: absolute;
+            top: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--secondary);
+            color: white;
+            padding: 10px 30px;
+            border-radius: 30px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            box-shadow: 0 10px 20px rgba(255, 107, 107, 0.4);
+            animation: pulse 1.5s infinite;
+        }
+        
+        .ad-icon {
+            font-size: 70px;
+            margin-bottom: 20px;
+            color: var(--accent);
+            animation: float 5s ease-in-out infinite;
+        }
+        
+        .ad-master h2 {
+            font-size: 2.2rem;
+            margin-bottom: 15px;
+            background: linear-gradient(90deg, var(--accent), white);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        
+        /* جعبه آرایشگاه‌ها */
+        .salon-box {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            margin: 30px 0;
+            box-shadow: var(--shadow);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            position: relative;
+            overflow: hidden;
+            animation: fadeInUp 0.8s ease-out both;
+            cursor: pointer;
+        }
+        
+        .salon-box:hover {
+            transform: translateY(-15px) scale(1.02);
+            box-shadow: var(--shadow-hover);
+        }
+        
+        .salon-box::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 100%;
+            height: 5px;
+            background: var(--gradient);
+        }
+        
+        .rank-badge {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            width: 60px;
+            height: 60px;
+            background: var(--gradient);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            font-weight: bold;
+            box-shadow: 0 10px 20px rgba(138, 43, 226, 0.3);
+            z-index: 2;
+        }
+        
+        h3 {
+            color: var(--primary-dark);
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+            padding-right: 70px;
+        }
+        
+        .rating {
+            color: #ffb300;
+            margin: 10px 0;
+            font-size: 1.3rem;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        
+        .rating-count {
+            color: #666;
+            font-size: 1rem;
+            margin-right: 10px;
+        }
+        
+        .loc {
+            background: rgba(138, 43, 226, 0.1);
+            color: var(--primary-dark);
+            padding: 10px 20px;
+            border-radius: 50px;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            margin: 15px 0;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+        
+        .salon-box:hover .loc {
+            background: rgba(138, 43, 226, 0.2);
+            transform: translateX(5px);
+        }
+        
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin: 20px 0;
+        }
+        
+        .tag {
+            background: rgba(0, 212, 255, 0.1);
+            color: #0c7b93;
+            padding: 8px 18px;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            transition: all 0.3s;
+            border: 1px solid rgba(0, 212, 255, 0.2);
+        }
+        
+        .tag:hover {
+            background: rgba(0, 212, 255, 0.2);
+            transform: translateY(-3px);
+        }
+        
+        .cta-button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            background: var(--gradient);
+            color: white;
+            padding: 15px 35px;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            text-decoration: none;
+            margin-top: 20px;
+            transition: all 0.3s;
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 10px 25px rgba(138, 43, 226, 0.3);
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+        
+        .cta-button::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 0%;
+            height: 100%;
+            background: var(--gradient-accent);
+            transition: all 0.5s;
+            z-index: -1;
+        }
+        
+        .cta-button:hover::before {
+            width: 100%;
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(138, 43, 226, 0.4);
+        }
+        
+        .cta-button i {
+            font-size: 1.2rem;
+            transition: transform 0.3s;
+        }
+        
+        .cta-button:hover i {
+            transform: translateX(5px);
+        }
+        
+        /* فوتر */
+        .footer {
+            background: var(--gradient);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+            border-radius: 30px 30px 0 0;
+            margin-top: 60px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .footer::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M0,0 L100,0 L100,100 Z" fill="rgba(255,255,255,0.05)"/></svg>');
+            background-size: cover;
+        }
+        
+        .footer-content {
+            position: relative;
+            z-index: 2;
+        }
+        
+        .footer h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+        
+        .stats {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin: 40px 0;
+            flex-wrap: wrap;
+        }
+        
+        .stat-item {
+            text-align: center;
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        .stat-number {
+            font-size: 3rem;
+            font-weight: bold;
+            background: linear-gradient(90deg, var(--accent), white);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            line-height: 1;
+        }
+        
+        .stat-label {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+        
+        /* ریسپانسیو */
+        @media (max-width: 768px) {
+            .container {
+                padding: 15px;
+            }
+            
+            h1 {
+                font-size: 2.2rem;
+            }
+            
+            .header {
+                padding: 40px 15px;
+            }
+            
+            .intro, .salon-box, .ad-master {
+                padding: 25px;
+            }
+            
+            .logo-container {
+                width: 100px;
+                height: 100px;
+            }
+            
+            .logo {
+                font-size: 40px;
+            }
+            
+            .stats {
+                gap: 20px;
+            }
+            
+            .stat-number {
+                font-size: 2.5rem;
+            }
+        }
+        
+        /* انیمیشن ورود تدریجی */
+        .salon-box:nth-child(1) { animation-delay: 0.1s; }
+        .salon-box:nth-child(2) { animation-delay: 0.2s; }
+        .salon-box:nth-child(3) { animation-delay: 0.3s; }
+        .salon-box:nth-child(4) { animation-delay: 0.4s; }
+        .salon-box:nth-child(5) { animation-delay: 0.5s; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- هدر با انیمیشن -->
+        <header class="header">
+            <div class="header-content">
+                <div class="logo-container">
+                    <div class="logo">
+                        <i class="fas fa-scissors"></i>
+                    </div>
+                    <div class="logo-badge">#1</div>
+                </div>
+                <h1>۵ آرایشگاه مردانه برتر ایذه</h1>
+                <p class="header-subtitle">بررسی تخصصی بر اساس رضایت مشتریان و مهارت آرایشگران | راهنمای انتخاب برتر</p>
+            </div>
+        </header>
+        
+        <!-- مقدمه -->
+        <section class="intro">
+            <p>اگر به دنبال <span class="highlight">بهترین آرایشگاه مردانه در ایذه</span> هستید، این راهنمای انیمیشنی حرفه‌ای دقیقاً برای شما طراحی شده است. لیست زیر بر اساس نظرات مشتریان، مهارت آرایشگران، نظافت و خدمات تخصصی رتبه‌بندی شده‌اند. هر آرایشگاه با جلوه‌های ویژه نمایش داده می‌شود.</p>
+        </section>
+        
+        <!-- تبلیغات ویژه با انیمیشن چشمگیر -->
+        <section class="ad-master">
+            <div class="ad-badge">پیشنهاد ویژه</div>
+            <div class="ad-icon">
+                <i class="fas fa-crown"></i>
+            </div>
+            <h2>آرایشگاه شما اینجا می‌درخشد!</h2>
+            <p class="rating">⭐⭐⭐⭐⭐ (۹۵ رأی ممتاز)</p>
+            <p class="loc"><i class="fas fa-map-marker-alt"></i> موقعیت ویژه در مرکز ایذه</p>
+            <p>آرایشگاه شما می‌تواند در این جایگاه ویژه با انیمیشن‌های چشمگیر دیده شود و مشتریان بیشتری جذب کنید. این موقعیت طلایی را از دست ندهید!</p>
+            <a href="#form" class="cta-button">
+                <span>درخواست درج ویژه</span>
+                <i class="fas fa-arrow-left"></i>
+            </a>
+        </section>
+        
+        <!-- آرایشگاه ۱ -->
+        <section class="salon-box">
+            <div class="rank-badge">۱</div>
+            <h3>آرایشگاه مردانه جنت</h3>
+            <div class="rating">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                <span class="rating-count">(۱۲۰ رأی مثبت)</span>
+            </div>
+            <div class="loc">
+                <i class="fas fa-map-marker-alt"></i>
+                خیابان امام، روبه‌روی بانک صادرات
+            </div>
+            <p>آرایشگاه جنت با بیش از ۱۵ سال سابقه، ارائه‌دهنده خدمات کوتاهی مدرن و اصلاح حرفه‌ای با بهترین تجهیزات روز دنیا.</p>
+            <div class="tags">
+                <span class="tag">کوتاهی مدرن</span>
+                <span class="tag">اصلاح حرفه‌ای</span>
+                <span class="tag">خدمات رنگ مو</span>
+                <span class="tag">مشاوره مدل مو</span>
+                <span class="tag">نوبت آنلاین</span>
+            </div>
+            <a href="#form" class="cta-button">
+                <span>ثبت درخواست رزرو</span>
+                <i class="fas fa-calendar-check"></i>
+            </a>
+        </section>
+        
+        <!-- آرایشگاه ۲ -->
+        <section class="salon-box">
+            <div class="rank-badge">۲</div>
+            <h3>آرایشگاه مردانه آریا</h3>
+            <div class="rating">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                <span class="rating-count">(۹۸ رأی مثبت)</span>
+            </div>
+            <div class="loc">
+                <i class="fas fa-map-marker-alt"></i>
+                میدان معلم، جنب پاساژ ارغوان
+            </div>
+            <p>فضای لوکس و مدرن، آرایشگران آموزش دیده در خارج از کشور، ارائه خدمات ویژه برای مراسمات و جشن‌ها.</p>
+            <div class="tags">
+                <span class="tag">محیط لوکس</span>
+                <span class="tag">آرایش عروس</span>
+                <span class="tag">خدمات ویژه مراسم</span>
+                <span class="tag">آرایشگران مجرب</span>
+                <span class="tag">ماسک مو طبیعی</span>
+            </div>
+            <a href="#form" class="cta-button">
+                <span>مشاهده نمونه کارها</span>
+                <i class="fas fa-images"></i>
+            </a>
+        </section>
+        
+        <!-- آرایشگاه ۳ -->
+        <section class="salon-box">
+            <div class="rank-badge">۳</div>
+            <h3>آرایشگاه مردانه بهمن</h3>
+            <div class="rating">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                <span class="rating-count">(۸۷ رأی مثبت)</span>
+            </div>
+            <div class="loc">
+                <i class="fas fa-map-marker-alt"></i>
+                بلوار مدرس، نزدیک پارک ملت
+            </div>
+            <p>قیمت مناسب با کیفیت عالی، نوبت‌دهی آنلاین سریع، محیط دنج و دوستانه مناسب برای تمام سنین.</p>
+            <div class="tags">
+                <span class="tag">قیمت مناسب</span>
+                <span class="tag">نوبت‌دهی آنلاین</span>
+                <span class="tag">محیط دوستانه</span>
+                <span class="tag">خدمات سریع</span>
+                <span class="tag">تخفیف ویژه</span>
+            </div>
+            <a href="#form" class="cta-button">
+                <span>دریافت نوبت آنلاین</span>
+                <i class="fas fa-mobile-alt"></i>
+            </a>
+        </section>
+        
+        <!-- آرایشگاه ۴ -->
+        <section class="salon-box">
+            <div class="rank-badge">۴</div>
+            <h3>آرایشگاه مردانه کوهستان</h3>
+            <div class="rating">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                <span class="rating-count">(۷۶ رأی مثبت)</span>
+            </div>
+            <div class="loc">
+                <i class="fas fa-map-marker-alt"></i>
+                خیابان سعدی، روبه‌روی بازار روز
+            </div>
+            <p>تأکید ویژه بر نظافت و بهداشت، استفاده از ضدعفونی‌کننده‌های استاندارد، آرایشگران با سابقه بالای ۱۰ سال.</p>
+            <div class="tags">
+                <span class="tag">نظافت عالی</span>
+                <span class="tag">ضدعفونی مداوم</span>
+                <span class="tag">آرایشگران با سابقه</span>
+                <span class="tag">محیط تمیز</span>
+                <span class="tag">وسایل یکبار مصرف</span>
+            </div>
+            <a href="#form" class="cta-button">
+                <span>مشاهده گواهی بهداشت</span>
+                <i class="fas fa-shield-alt"></i>
+            </a>
+        </section>
+        
+        <!-- آرایشگاه ۵ -->
+        <section class="salon-box">
+            <div class="rank-badge">۵</div>
+            <h3>آرایشگاه مردانه هنر</h3>
+            <div class="rating">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+                <span class="rating-count">(۶۵ رأی مثبت)</span>
+            </div>
+            <div class="loc">
+                <i class="fas fa-map-marker-alt"></i>
+                خیابان طالقانی، نزدیک داروخانه دکتری
+            </div>
+            <p>تخصص در مدل‌های روز دنیا، استفاده از محصولات اصل و باکیفیت، مشاوره تخصصی برای انتخاب بهترین مدل مو.</p>
+            <div class="tags">
+                <span class="tag">مدل‌های به روز</span>
+                <span class="tag">مشاوره تخصصی</span>
+                <span class="tag">محصولات اورجینال</span>
+                <span class="tag">آموزش مدل‌دهی</span>
+                <span class="tag">خدمات مشتری</span>
+            </div>
+            <a href="#form" class="cta-button">
+                <span>دریافت مشاوره رایگان</span>
+                <i class="fas fa-headset"></i>
+            </a>
+        </section>
+        
+        <!-- فوتر با آمار چشمگیر -->
+        <footer class="footer" id="form">
+            <div class="footer-content">
+                <h2>اینجا کسب‌وکار شما می‌درخشد!</h2>
+                <p>صفحه‌ای که مشاهده کردید نمونه‌ای از قابلیت‌های نمایش حرفه‌ای با انیمیشن‌های جذاب است. می‌توانیم برای کسب‌وکار شما چنین صفحه‌ای طراحی کنیم.</p>
+                
+                <div class="stats">
+                    <div class="stat-item">
+                        <div class="stat-number">+۸۵٪</div>
+                        <div class="stat-label">افزایش مشتری</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">۴.۹</div>
+                        <div class="stat-label">میانگین امتیاز</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">۲۴/۷</div>
+                        <div class="stat-label">پشتیبانی</div>
+                    </div>
+                </div>
+                
+                <p style="max-width: 700px; margin: 30px auto; font-size: 1.1rem;">طراحی صفحه اختصاصی با انیمیشن‌های حرفه‌ای، امکان درج عکس‌ها و نمونه کارها، سیستم رزرو آنلاین و پنل مدیریت برای شما.</p>
+                
+                <a href="#form" class="cta-button" style="background: var(--gradient-accent); margin-top: 30px;">
+                    <span>درخواست طراحی صفحه اختصاصی</span>
+                    <i class="fas fa-magic"></i>
+                </a>
+                
+                <p style="margin-top: 40px; opacity: 0.8; font-size: 0.9rem;">© ۲۰۲۳ - طراحی شده با جلوه‌های ویژه انیمیشنی - کلیه حقوق محفوظ است</p>
+            </div>
+        </footer>
+    </div>
+    
+    <script>
+        // اضافه کردن انیمیشن‌های تعاملی بیشتر
+        document.addEventListener('DOMContentLoaded', function() {
+            // انیمیشن برای دکمه‌ها هنگام hover
+            const buttons = document.querySelectorAll('.cta-button');
+            buttons.forEach(button => {
+                button.addEventListener('mouseenter', function() {
+                    this.style.transform = 'translateY(-8px) scale(1.05)';
+                });
+                
+                button.addEventListener('mouseleave', function() {
+                    this.style.transform = 'translateY(0) scale(1)';
+                });
+            });
+            
+            // انیمیشن برای باکس آرایشگاه‌ها هنگام اسکرول
+            const salonBoxes = document.querySelectorAll('.salon-box');
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -100px 0px'
+            };
+            
+            const observer = new IntersectionObserver(function(entries) {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.animation = 'fadeInUp 0.8s ease-out forwards';
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+            
+            salonBoxes.forEach(box => {
+                observer.observe(box);
+            });
+            
+            // انیمیشن برای تگ‌ها
+            const tags = document.querySelectorAll('.tag');
+            tags.forEach(tag => {
+                tag.addEventListener('mouseenter', function() {
+                    this.style.transform = 'translateY(-5px)';
+                });
+                
+                tag.addEventListener('mouseleave', function() {
+                    this.style.transform = 'translateY(0)';
+                });
+            });
+            
+            // شناور شدن لوگو
+            const logoContainer = document.querySelector('.logo-container');
+            setInterval(() => {
+                logoContainer.style.animation = 'float 6s ease-in-out infinite';
+            }, 1000);
+            
+            // افکت تایپ برای عنوان‌ها (شبیه‌سازی)
+            const highlights = document.querySelectorAll('.highlight');
+            highlights.forEach(highlight => {
+                const text = highlight.textContent;
+                highlight.innerHTML = '';
+                let i = 0;
+                const typeWriter = () => {
+                    if (i < text.length) {
+                        highlight.innerHTML += text.charAt(i);
+                        i++;
+                        setTimeout(typeWriter, 50);
+                    }
+                };
+                // فقط در صورت نمایش آیتم
+                const observer2 = new IntersectionObserver((entries) => {
+                    if (entries[0].isIntersecting) {
+                        setTimeout(typeWriter, 500);
+                        observer2.unobserve(highlight);
+                    }
+                });
+                observer2.observe(highlight);
+            });
+        });
+    </script>
+</body>
+</html>
